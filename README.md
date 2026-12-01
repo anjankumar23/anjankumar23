@@ -7,13 +7,11 @@
 
 ---
 
-## About Me
+## 👨‍💻 About Me
 
-🎓 B.Tech in Civil Engineering at **IIT Kharagpur**
+I'm a pre-final year B.Tech student at IIT Kharagpur, specializing in backend development, scalable APIs, and distributed systems. I like building systems that go beyond a demo — real APIs, real data pipelines, real automation. Most recently, I shipped a 4-service platform as an SDE Intern at Pine Labs, working with FastAPI and async Python on a Document AI / KYC verification platform.
 
-💻 Passionate about **Data Analysis** and **Data Structures & Algorithms**
-
- Currently learning
+I'm hands-on with Python, Golang, Node.js, Redis, Docker, MongoDB, and PostgreSQL, and currently looking for Software Engineering Internships.
 
 - Backend Development
 - AI/ML
