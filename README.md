@@ -1,5 +1,5 @@
 <h1 align="center">Hi, I'm Anjan Kumar</h1>
-<h3 align="center">B.Tech @ IIT Kharagpur | C++ Developer | Backend Enthusiast | AI Explorer</h3>
+<h3 align="center">Backend & AI/ML Engineer · Pre-final year B.Tech, IIT Kharagpur</h3>
 
 <p align="center">
   <img src="https://readme-typing-svg.herokuapp.com?font=Poppins&size=24&duration=3000&pause=1000&center=true&vCenter=true&width=600&lines=Competitive+Programmer;Backend+Developer;C%2B%2B+%7C+DSA+%7C+SQL;Building+Projects+that+Solve+Problems" />
